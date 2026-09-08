@@ -1,0 +1,6 @@
+# JavDB 专属分流规则
+DOMAIN-SUFFIX,javdb.com
+DOMAIN-SUFFIX,javdb52.com
+DOMAIN-SUFFIX,javdb001.com
+DOMAIN-SUFFIX,javdb365.com
+DOMAIN-KEYWORD,javdb
