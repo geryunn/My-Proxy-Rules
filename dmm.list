@@ -1,0 +1,22 @@
+# === DMM / FANZA 必须走日本节点 ===
+DOMAIN-SUFFIX,dmm.com
+DOMAIN-SUFFIX,dmm.co.jp
+DOMAIN-SUFFIX,dmm-extension.com
+DOMAIN-SUFFIX,fanza.com
+DOMAIN-SUFFIX,fanza.co.jp
+DOMAIN-KEYWORD,fanza
+DOMAIN-KEYWORD,dmm
+DOMAIN-SUFFIX,abema.tv
+DOMAIN-SUFFIX,abema.io
+DOMAIN-KEYWORD,abema
+DOMAIN-SUFFIX,nicovideo.jp
+DOMAIN-SUFFIX,niconico.jp
+DOMAIN-SUFFIX,tver.jp
+DOMAIN-SUFFIX,paravi.jp
+DOMAIN-SUFFIX,u-next.jp
+DOMAIN-SUFFIX,unext.jp
+DOMAIN-SUFFIX,fod.fujitv.co.jp
+DOMAIN-SUFFIX,dlsite.com
+DOMAIN-SUFFIX,mgstage.com
+DOMAIN-SUFFIX,surugaya.jp
+DOMAIN-KEYWORD,surugaya
