@@ -1,0 +1,4 @@
+rules:
+  - RULE-SET,chiphell,DIRECT
+  - DOMAIN-SUFFIX,chiphell.com,DIRECT  # 备用直接规则
+  # ... 你原本的其他规则 ...
